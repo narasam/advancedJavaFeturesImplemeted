@@ -1,0 +1,18 @@
+Breakdown of the Feedback
+“Solution for the velocity problem is linear and there are no comments regarding possible improvements.”
+
+The candidate provided a solution with linear time complexity, which is acceptable in many cases.
+
+However, the reviewer notes a lack of commentary or reflection on whether the solution could be optimized further—suggesting missed opportunities to demonstrate deeper problem-solving or critical thinking.
+
+“Solution for the java problems does not validate inputs and does not throw exceptions where it is needed.”
+
+Input validation is a core part of robust software design. The absence of checks (e.g., for nulls, invalid formats, or boundary conditions) implies that the code may fail unpredictably.
+
+Not throwing exceptions where appropriate means the code lacks defensive programming practices, which are crucial in production-grade systems.
+
+“Did not implement equals method for objects like Person. As a result isAuthorisedUser functionality is not going to work.”
+
+In Java, failing to override equals() (and often hashCode()) in domain objects like Person can break logic that relies on object comparison.
+
+The isAuthorisedUser functionality likely checks if a given Person exists in a list or set, and without a proper equals() method, such checks will fail—even if the data matches.
